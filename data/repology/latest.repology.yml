@@ -1,25 +1,15 @@
-- repo: slackwarearm_15_0
-  subrepo: slackware
+- repo: aosc
+  srcname: app-utils/neofetch
   binname: neofetch
   visiblename: neofetch
-  version: 20211210_ccd5d9f5
+  version: 8.0.2
   origversion: null
-  status: incorrect
+  status: untrusted
+  summary: A command-line system information tool
   maintainers:
-    - volkerdi@slackware.com
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: neofetch
-  binnames:
-    - neofetch
-  visiblename: neofetch
-  version: 7.1.0
-  origversion: 7.1.0-4
-  status: newest
-  maintainers:
-    - iwamatsu@debian.org
+    - fallback-mnt-aosc@repology
   categories:
-    - misc
+    - utils
 - repo: aerynos
   srcname: neofetch
   visiblename: neofetch
@@ -27,82 +17,6 @@
   origversion: null
   status: newest
   summary: Command-line system information tool
-  licenses:
-    - MIT
-- repo: raspbian_stable
-  subrepo: main
-  srcname: neofetch
-  binnames:
-    - neofetch
-  visiblename: neofetch
-  version: 7.1.0
-  origversion: 7.1.0-4
-  status: newest
-  maintainers:
-    - iwamatsu@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: neofetch
-  binnames:
-    - neofetch
-  visiblename: neofetch
-  version: 7.1.0
-  origversion: 7.1.0-4
-  status: newest
-  maintainers:
-    - iwamatsu@debian.org
-  categories:
-    - misc
-- repo: nix_stable_25_11
-  srcname: neofetch
-  visiblename: neofetch-unstable
-  version: "2021-12-10"
-  origversion: null
-  status: untrusted
-  summary: Fast, highly customizable system info script
-  maintainers:
-    - herdiansyah@netc.eu
-  licenses:
-    - MIT
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: neofetch
-  binnames:
-    - neofetch
-  visiblename: neofetch
-  version: 7.1.0
-  origversion: 7.1.0-2
-  status: newest
-  maintainers:
-    - iwamatsu@debian.org
-  categories:
-    - utils
-- repo: alpine_3_17
-  subrepo: community
-  srcname: neofetch
-  binname: neofetch-doc
-  visiblename: neofetch-doc
-  version: 7.1.0
-  origversion: 7.1.0-r1
-  status: newest
-  summary: A CLI system information tool written in Bash that supports displaying images (documentation)
-  maintainers:
-    - dawidd0811@gmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_17
-  subrepo: community
-  srcname: neofetch
-  binname: neofetch
-  visiblename: neofetch
-  version: 7.1.0
-  origversion: 7.1.0-r1
-  status: newest
-  summary: A CLI system information tool written in Bash that supports displaying images
-  maintainers:
-    - dawidd0811@gmail.com
   licenses:
     - MIT
 - repo: alpine_3_18
@@ -142,6 +56,17 @@
   summary: A CLI system information tool written in Bash that supports displaying images
   maintainers:
     - dawidd0811@gmail.com
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: user
+  srcname: neofetch
+  binname: neofetch
+  visiblename: neofetch
+  version: 7.1.0
+  origversion: 7.1.0-r1
+  status: newest
+  summary: Simple system information script
   licenses:
     - MIT
 - repo: alpine_3_19
@@ -239,18 +164,6 @@
     - MIT
   categories:
     - Monitoring
-- repo: aosc
-  srcname: app-utils/neofetch
-  binname: neofetch
-  visiblename: neofetch
-  version: 8.0.2
-  origversion: null
-  status: untrusted
-  summary: A command-line system information tool
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - utils
 - repo: aur
   srcname: neofetch
   binname: neofetch
@@ -296,17 +209,6 @@
   summary: CLI system information tool written in Bash
   maintainers:
     - cem@carbslinux.org
-  licenses:
-    - MIT
-- repo: chimera
-  subrepo: user
-  srcname: neofetch
-  binname: neofetch
-  visiblename: neofetch
-  version: 7.1.0
-  origversion: 7.1.0-r1
-  status: newest
-  summary: Simple system information script
   licenses:
     - MIT
 - repo: chimera
@@ -449,20 +351,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - app-misc
-- repo: fedora_39
-  subrepo: release
-  srcname: neofetch
-  binnames:
-    - neofetch
-  visiblename: neofetch
-  version: 7.1.0
-  origversion: 7.1.0-10.fc39
-  status: newest
-  summary: CLI system information tool written in Bash
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: neofetch
@@ -695,15 +583,17 @@
     - herdiansyah@netc.eu
   licenses:
     - MIT
-- repo: pclinuxos
+- repo: nix_stable_25_11
   srcname: neofetch
-  visiblename: neofetch
-  version: 7.1.1
-  origversion: 7.1.1-2pclos2022
-  status: incorrect
-  summary: CLI system information tool written in Bash
-  categories:
-    - System/Configuration/Hardware
+  visiblename: neofetch-unstable
+  version: "2021-12-10"
+  origversion: null
+  status: untrusted
+  summary: Fast, highly customizable system info script
+  maintainers:
+    - herdiansyah@netc.eu
+  licenses:
+    - MIT
 - repo: openbsd
   srcname: sysutils/neofetch
   binname: neofetch
@@ -916,6 +806,15 @@
     - iwamatsu@debian.org
   categories:
     - misc
+- repo: pclinuxos
+  srcname: neofetch
+  visiblename: neofetch
+  version: 7.1.1
+  origversion: 7.1.1-2pclos2022
+  status: incorrect
+  summary: CLI system information tool written in Bash
+  categories:
+    - System/Configuration/Hardware
 - repo: pisi_main
   subrepo: main
   srcname: util/misc/neofetch
@@ -964,19 +863,58 @@
     - pkgsrc-users@netbsd.org
   categories:
     - sysutils
-- repo: pureos_amber
-  subrepo: amber/main
+- repo: pureos_byzantium
+  subrepo: byzantium/main
   srcname: neofetch
   binnames:
     - neofetch
   visiblename: neofetch
-  version: 6.0.0
-  origversion: 6.0.0-2
-  status: outdated
+  version: 7.1.0
+  origversion: 7.1.0-2
+  status: newest
   maintainers:
     - iwamatsu@debian.org
   categories:
     - utils
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: neofetch
+  binnames:
+    - neofetch
+  visiblename: neofetch
+  version: 7.1.0
+  origversion: 7.1.0-4
+  status: newest
+  maintainers:
+    - iwamatsu@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: neofetch
+  binnames:
+    - neofetch
+  visiblename: neofetch
+  version: 7.1.0
+  origversion: 7.1.0-4
+  status: newest
+  maintainers:
+    - iwamatsu@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: neofetch
+  binnames:
+    - neofetch
+  visiblename: neofetch
+  version: 7.1.0
+  origversion: 7.1.0-4
+  status: newest
+  maintainers:
+    - iwamatsu@debian.org
+  categories:
+    - misc
 - repo: ravenports
   srcname: neofetch
   binname: neofetch
@@ -1077,6 +1015,43 @@
   status: incorrect
   maintainers:
     - volkerdi@slackware.com
+- repo: slackwarearm_15_0
+  subrepo: slackware
+  binname: neofetch
+  visiblename: neofetch
+  version: 20211210_ccd5d9f5
+  origversion: null
+  status: incorrect
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slitaz_i486
+  srcname: neofetch
+  binname: neofetch
+  visiblename: neofetch
+  version: 7.1.0
+  origversion: null
+  status: newest
+  summary: A command-line system information tool
+  maintainers:
+    - pascal.bellard@slitaz.org
+  licenses:
+    - MIT
+  categories:
+    - misc
+- repo: slitaz_x86_64
+  srcname: neofetch
+  binname: neofetch
+  visiblename: neofetch
+  version: 7.1.0
+  origversion: null
+  status: newest
+  summary: A command-line system information tool
+  maintainers:
+    - pascal.bellard@slitaz.org
+  licenses:
+    - MIT
+  categories:
+    - misc
 - repo: solus
   srcname: neofetch
   binname: neofetch
