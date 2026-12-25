@@ -1,0 +1,112 @@
+about:
+  description: "🖼️  A command-line system information tool written in bash 3.2+"
+  license: MIT
+  homepage: 
+  head: ccd5d9f
+  archived: true
+  latestVersion: "7.1.0"
+  latestRelease: "7.1.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-25T06:57:06Z
+timeline:
+  created: 2015-12-30
+  lastCommit: 2021-12-10
+  lastVersion: 2020-08-02
+  lastRelease: 2020-08-02
+  lastPrerelease: 
+popularity:
+  star: 23592
+  watcher: 4
+  fork: 1774
+  release: 32
+  contributor: 199
+  pullRequest: 1250
+  issue: 1195
+language:
+  Shell: 376936
+  Roff: 12449
+  Makefile: 418
+totalBytes: 389803
+recent:
+  last30d:
+    since: 2026-11-25
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last60d:
+    since: 2026-10-26
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last90d:
+    since: 2026-09-26
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last180d:
+    since: 2026-06-28
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last360d:
+    since: 2025-12-30
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last720d:
+    since: 2025-01-04
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+total:
+  release: 32
+  mergedPR: 767
+  openPR: 177
+  closedIssue: 905
+  openIssue: 290
+  commit: 5274
+---
+path: /home/runner/.x-repo/github.com/dylanaraps/neofetch
+collectedAt: 2026-12-25T06:57:08Z
+loc:
+  Bash:
+    code: 9654
+    comments: 1002
+    blanks: 936
+    files: 1
+  Makefile:
+    code: 13
+    comments: 0
+    blanks: 3
+    files: 1
+  Markdown:
+    code: 0
+    comments: 148
+    blanks: 49
+    files: 3
+total:
+  code: 9667
+  comments: 1150
+  blanks: 988
+  files: 5
+---
+
+---
