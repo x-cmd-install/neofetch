@@ -1,15 +1,40 @@
-- repo: aosc
-  srcname: app-utils/neofetch
-  binname: neofetch
+- repo: haikuports_master
+  srcname: app-misc/neofetch
+  visiblename: app-misc/neofetch
+  version: 7.1.0
+  origversion: null
+  status: newest
+  categories:
+    - app-misc
+- repo: kiss_community
+  subrepo: community
+  srcname: neofetch
   visiblename: neofetch
-  version: 8.0.2
+  version: 7.1.0
+  origversion: null
+  status: newest
+  maintainers:
+    - dylan.araps@gmail.com
+- repo: nix_stable_25_11
+  srcname: neofetch
+  visiblename: neofetch-unstable
+  version: "2021-12-10"
   origversion: null
   status: untrusted
-  summary: A command-line system information tool
+  summary: Fast, highly customizable system info script
   maintainers:
-    - fallback-mnt-aosc@repology
+    - herdiansyah@netc.eu
+  licenses:
+    - MIT
+- repo: pclinuxos
+  srcname: neofetch
+  visiblename: neofetch
+  version: 7.1.1
+  origversion: 7.1.1-2pclos2022
+  status: incorrect
+  summary: CLI system information tool written in Bash
   categories:
-    - utils
+    - System/Configuration/Hardware
 - repo: aerynos
   srcname: neofetch
   visiblename: neofetch
@@ -56,17 +81,6 @@
   summary: A CLI system information tool written in Bash that supports displaying images
   maintainers:
     - dawidd0811@gmail.com
-  licenses:
-    - MIT
-- repo: chimera
-  subrepo: user
-  srcname: neofetch
-  binname: neofetch
-  visiblename: neofetch
-  version: 7.1.0
-  origversion: 7.1.0-r1
-  status: newest
-  summary: Simple system information script
   licenses:
     - MIT
 - repo: alpine_3_19
@@ -134,6 +148,15 @@
     - achill@achill.org
   licenses:
     - MIT
+- repo: gobolinux
+  srcname: Neofetch
+  visiblename: Neofetch
+  version: 7.1.0
+  origversion: null
+  status: newest
+  summary: System info script
+  licenses:
+    - The MIT License (MIT)
 - repo: alt_p11
   srcname: neofetch
   binnames:
@@ -164,6 +187,18 @@
     - MIT
   categories:
     - Monitoring
+- repo: aosc
+  srcname: app-utils/neofetch
+  binname: neofetch
+  visiblename: neofetch
+  version: 8.0.2
+  origversion: null
+  status: untrusted
+  summary: A command-line system information tool
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - utils
 - repo: aur
   srcname: neofetch
   binname: neofetch
@@ -209,6 +244,17 @@
   summary: CLI system information tool written in Bash
   maintainers:
     - cem@carbslinux.org
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: user
+  srcname: neofetch
+  binname: neofetch
+  visiblename: neofetch
+  version: 7.1.0
+  origversion: 7.1.0-r1
+  status: newest
+  summary: Simple system information script
   licenses:
     - MIT
 - repo: chimera
@@ -413,32 +459,6 @@
   origversion: null
   status: newest
   summary: System information script
-- repo: gobolinux
-  srcname: Neofetch
-  visiblename: Neofetch
-  version: 7.1.0
-  origversion: null
-  status: newest
-  summary: System info script
-  licenses:
-    - The MIT License (MIT)
-- repo: haikuports_master
-  srcname: app-misc/neofetch
-  visiblename: app-misc/neofetch
-  version: 7.1.0
-  origversion: null
-  status: newest
-  categories:
-    - app-misc
-- repo: kiss_community
-  subrepo: community
-  srcname: neofetch
-  visiblename: neofetch
-  version: 7.1.0
-  origversion: null
-  status: newest
-  maintainers:
-    - dylan.araps@gmail.com
 - repo: liguros_stable
   srcname: app-misc/neofetch
   visiblename: app-misc/neofetch
@@ -573,17 +593,6 @@
   licenses:
     - MIT
 - repo: nix_stable_25_05
-  srcname: neofetch
-  visiblename: neofetch-unstable
-  version: "2021-12-10"
-  origversion: null
-  status: untrusted
-  summary: Fast, highly customizable system info script
-  maintainers:
-    - herdiansyah@netc.eu
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
   srcname: neofetch
   visiblename: neofetch-unstable
   version: "2021-12-10"
@@ -806,15 +815,6 @@
     - iwamatsu@debian.org
   categories:
     - misc
-- repo: pclinuxos
-  srcname: neofetch
-  visiblename: neofetch
-  version: 7.1.1
-  origversion: 7.1.1-2pclos2022
-  status: incorrect
-  summary: CLI system information tool written in Bash
-  categories:
-    - System/Configuration/Hardware
 - repo: pisi_main
   subrepo: main
   srcname: util/misc/neofetch
@@ -1024,34 +1024,6 @@
   status: incorrect
   maintainers:
     - volkerdi@slackware.com
-- repo: slitaz_i486
-  srcname: neofetch
-  binname: neofetch
-  visiblename: neofetch
-  version: 7.1.0
-  origversion: null
-  status: newest
-  summary: A command-line system information tool
-  maintainers:
-    - pascal.bellard@slitaz.org
-  licenses:
-    - MIT
-  categories:
-    - misc
-- repo: slitaz_x86_64
-  srcname: neofetch
-  binname: neofetch
-  visiblename: neofetch
-  version: 7.1.0
-  origversion: null
-  status: newest
-  summary: A command-line system information tool
-  maintainers:
-    - pascal.bellard@slitaz.org
-  licenses:
-    - MIT
-  categories:
-    - misc
 - repo: solus
   srcname: neofetch
   binname: neofetch
@@ -1154,15 +1126,30 @@
     - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - universe/misc
-- repo: wikidata
-  srcname: Q28975245
+- repo: vaur
+  srcname: neofetch
+  binname: neofetch
   visiblename: neofetch
   version: 7.1.0
-  origversion: null
+  origversion: 7.1.0-2
   status: newest
-  summary: system information shell tool
+  summary: A CLI system information tool written in BASH that supports displaying images.
+  maintainers:
+    - muflone@aur
   licenses:
-    - MIT License
+    - MIT
+- repo: vaur
+  srcname: neofetch-git
+  binname: neofetch-git
+  visiblename: neofetch-git
+  version: 3.2.0.r47.gc3c6404
+  origversion: 3.2.0.r47.gc3c6404-1
+  status: rolling
+  summary: A CLI system information tool written in BASH that supports displaying images.
+  maintainers:
+    - dylan@aur
+  licenses:
+    - MIT
 - repo: yacp
   srcname: neofetch
   binnames:
