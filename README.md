@@ -24,6 +24,16 @@ Total: **9,667** lines of code across **5** files in the top 5 languages.
 | Makefile | 13 | 0 | 3 | 1 |
 | Markdown | 0 | 148 | 49 | 3 |
 
+## OpenSSF Scorecard
+
+Overall score: **3 / 10**
+
+Lowest-scoring checks:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Token-Permissions** (-1/10) — No tokens found
+
 ## Source
 
 - **Upstream**: <https://github.com/dylanaraps/neofetch>
@@ -36,7 +46,7 @@ Total: **9,667** lines of code across **5** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 23,592 · **Forks**: 1,774 · **Open issues**: 1,195 · **Contributors**: 199
+- **Stars**: 23,592 · **Forks**: 1,775 · **Open issues**: 1,195 · **Contributors**: 199
 
 ## Totals (cumulative)
 
@@ -46,12 +56,21 @@ Total: **9,667** lines of code across **5** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-28 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-27 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-27 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-29 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-31 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+## Distribution status
+
+Reported by **95** distros on [repology.org](https://repology.org/project/neofetch). **72** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Ubuntu 24.04 LTS | `7.1.0` | ✅ latest |
+| Alpine edge | `7.1.0` | ✅ latest |
 
 ## Improve this data
 
@@ -62,4 +81,4 @@ Install metadata for neofetch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:57:28Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:42:31Z._
